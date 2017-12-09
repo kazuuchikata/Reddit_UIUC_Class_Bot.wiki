@@ -49,7 +49,11 @@ A: Currently, the bot can recognize the subject followed by the class number, li
 
 ### Q: How does Bob-E get all of this information?
 
-A: Bob-E looks at a lot of places for information. The [CISAPI](https://courses.illinois.edu/cisdocs/explorer) is used for most of the information like class name, class description, and terms offered. 
+A: Bob-E looks at a lot of places for information. The [CISAPI](https://courses.illinois.edu/cisdocs/explorer) is used for most of the information like class name, class description, and terms offered. The [GPA Data](http://waf.cs.illinois.edu/discovery/gpa_of_every_course_at_illinois/) provided by Professor Fagen was used to lookup average GPAs (You can find the full raw data [here](https://courses.engr.illinois.edu/cs199205/fa2016/experiences.php#exp3).
+
+### Q: Can I fork/clone this repo and make my own version?
+
+A: Yep! Just follow the MIT License.
 
 ### Q: I want to give feedback! Where should I leave it?
 
