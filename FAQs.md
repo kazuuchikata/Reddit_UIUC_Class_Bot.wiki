@@ -47,6 +47,10 @@ A: Currently, the bot can recognize the subject followed by the class number, li
     Intro to Computing for Non-Tech Majors
     105
 
+### Q: How does Bob-E get all of this information?
+
+A: Bob-E looks at a lot of places for information. The [CISAPI](https://courses.illinois.edu/cisdocs/explorer) is used for most of the information like class name, class description, and terms offered. 
+
 ### Q: I want to give feedback! Where should I leave it?
 
 A: Thanks for helping out! Please go to this link and fill out the form (it's completely anonymous): https://goo.gl/forms/4zZ3B2BkVXMw2cAy1
